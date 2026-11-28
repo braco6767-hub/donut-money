@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "rubymod",
+  "version": "${version}",
+  "name": "Ruby Mod",
+  "description": "Adds a craftable Ruby and a private wallet panel (press N).",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.rubymod.RubyMod"
+    ],
+    "client": [
+      "com.example.rubymod.RubyModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
