@@ -1,0 +1,11 @@
+private static void renderHud(DrawContext context, RenderTickCounter tickCounter) {
+    if (!visible) {
+        return;
+    }
+    TextRenderer font = MinecraftClient.getInstance().textRenderer;
+    String text = "Wallet: $" + Wallet.format();
+    int width = font.getWidth(text);
+    int x = context.getScaledWindowWidth() - width - 12;
+    context.fill(x - 4, 4, x + width + 4, 20, 0x90000000);
+    context.drawTextWithShadow(font, text, x, 8, 0xFFFFD700);
+}
